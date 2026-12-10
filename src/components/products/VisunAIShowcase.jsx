@@ -10,7 +10,7 @@ import visunImg from './visun-dashboard.png';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const VISUNAI = 'https://visunai.globalcyberassociates.com';
+const VISUNAI = 'https://visunai.com';
 
 /* ─── Particle Canvas ─────────────────────────────────────── */
 function ParticleCanvas() {
