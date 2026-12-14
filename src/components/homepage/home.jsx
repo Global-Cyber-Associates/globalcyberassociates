@@ -9,6 +9,7 @@ import Hero from "./hero/hero.jsx";
 import Features from "../4phases/phases.jsx";
 import MythBuster from "./mythbuster/mythbuster.jsx";
 import LeadMagnet from "./leadmagnet/leadmagnet.jsx";
+import Reviews from "../testimonials/reviews.jsx";
 
 const SITE_URL = "https://www.globalcyberassociates.com";
 
@@ -217,6 +218,11 @@ const Home = () => {
         <div data-chapter="4" className="sj-reveal-clip sj-section-glow">
           <LeadMagnet />
         </div>
+
+        <Divider />
+
+        {/* ── Customer testimonials ── */}
+        <Reviews />
 
         <Divider />
 

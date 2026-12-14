@@ -120,6 +120,12 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 
+/* For logos with dark lettering or a white background of their own. */
+.ls-logo-item.ls-logo-light,
+.ls-logo-item.ls-logo-light:hover {
+  background: #fff;
+}
+
 .ls-logo-img {
   max-height: 46px;
   max-width: 140px;

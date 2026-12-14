@@ -12,6 +12,8 @@ const clients = [
   { name: "NSys Technologies", logo: nsysLogo, type: "img" },
   { name: "Eshwari & Co.", logo: eshwaricoLogo, type: "img" },
   { name: "iDes Labs", logo: idesLabsLogo, type: "img" },
+  { name: "Avotrix", logo: "/logos/avotrix.png", type: "img", light: true },
+  { name: "Staunch Technologies", logo: "/logos/staunch.webp", type: "img", light: true },
 ];
 
 const marqueeItems = [...clients, ...clients];
@@ -31,7 +33,7 @@ export default function ClientLogoStrip() {
 
         <div className="ls-marquee-track" aria-label="Client logos">
           {marqueeItems.map((client, i) => (
-            <div className="ls-logo-item" key={`${client.name}-${i}`}>
+            <div className={`ls-logo-item${client.light ? " ls-logo-light" : ""}`} key={`${client.name}-${i}`}>
               <img
                 src={client.logo}
                 alt={client.name}
